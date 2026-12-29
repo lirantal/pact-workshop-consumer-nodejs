@@ -448,7 +448,7 @@ Consumer Development Guidelines:
 * At first, you need to setup the pact server to run as a mock for the Reviews service. Look for instantiating a `new Pact()` as the provider object and then setting it up to listen for interactions, i.e: `provider.setup()`.
 * Next, continue to writing a unit test for the Reviews client which defines an interaction, triggers a method on the Reviews client utility and asserts the utility method as well as verify that the interaction has been made successfully. More on how to write a contract unit test below.
 * Finally, after all the interactions and expectations been simulated it is required to call `provider.finalize()` which validates all interactions and creates the pact contract.
-* To execute your contract testing run `npm run test` just as if you'd run unit tests on other projects.
+* In the current Node.js 24 setup, `npm run test` prints `Legacy Pact binary tests are skipped in Node.js 24 CI`. A zero exit status confirms only that the placeholder ran.
 
 #### Contract Testing as Unit Tests
 
